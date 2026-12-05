@@ -1,2 +1,2 @@
-print("Bonjour, je suis Samuel !")
+print("Hello, je suis Samuel !")
 print("Ligne dans index")
