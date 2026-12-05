@@ -1,5 +1,0 @@
-{
-  "chemin_donnees": "data/mesures.csv",
-  "seuil_alerte_temperature_c": 80,
-  "mode_debug": true
-}
